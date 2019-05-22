@@ -7,5 +7,4 @@ Download installation file for Windows x64
 
 After downloading the installer, it should be run with administrator rights, otherwise the system will request them after launching the installer. Downloaded file is on the figure below:
 
-![](C:\Users\Ksenia Slavina\Documents\BlockChain Platform Credits\Node Installation Windows)
 
