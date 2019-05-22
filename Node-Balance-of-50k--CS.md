@@ -2,7 +2,7 @@ There is a node participating in consensus with the balance of 50 000+ CS. Both 
 
 ![node_pic](https://user-images.githubusercontent.com/50901107/58171707-9501ae80-7c64-11e9-869a-5acd290bc66a.png)
 
-In order to use Web wallet, go to https://wallet.credits.com/testnet or use the Desktop Wallet App. Some users experience technical issues using key files such as NodePrivate and NodePublic, when login into Desktop Wallet App. For a better user experience, Json key can be created with the following instructions:
+In order to use Web wallet, go to https://wallet.credits.com/testnet or use the Desktop Wallet App. Some users experience technical issues using key files such as NodePrivate and NodePublic, when login into Desktop Wallet App. For a better user experience, it is suggested to create Json key following given instructions:
 
 1. Open the command line using shortcut (Win+R). Then type CMD
 2. Write the commands in the given order:
