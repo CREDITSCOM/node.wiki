@@ -72,8 +72,8 @@ public class Contract extends SmartContract {
 
 The standard deployment procedure contains 3 steps: 
 1. Writing a smart contract 
-2. Correct spelling for verification (Press the “Build” button) 
-3. Deployment (The “Deploy” button)
+2. Correct spelling for verification (Pressing the “Build” button) 
+3. Deployment (Pressing the “Deploy” button)
 
 The picture below represents the Credit Desktop Wallet window which displays methods of our smart contract, after clicking the “Build” button. 
 
