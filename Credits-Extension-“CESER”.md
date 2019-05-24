@@ -139,17 +139,21 @@ if(r.result)
 •	result is going to have a boolean value with a checking result
 
 •	Obj looks like:
+```
 {
 	Key: public key whose data is requested 
 }
-
+```
 **Can be undefined**
 
 If a key is not specified or Obj is _undefined_, then the balance of authorized wallet is going to be returned.
 
 **Call Examples**
+
 CreditsExtension.balanceGet(undefined,callBack)
+
 CreditsExtension.balanceGet({},callBack)
+
 CreditsExtension.balanceGet({Key:”Requested key”},callBack)
 
 **Completion example**
@@ -164,7 +168,9 @@ return;
 ```
 
 CreditsExtension.getHistory(Obj,callBack)
+
 •	Returns transaction history by a public key
+
 •	object Obj has a form of: 
 ```
 {
