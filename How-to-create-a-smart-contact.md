@@ -24,21 +24,21 @@ In order to write a list, the standard methods are used for adding the element t
 ## Reading an array
 
 **Method which returns the number of lines of an array list** 
-
+```
    public int count(){
 
         return list.size();
     }
-
+```
 **Accessing array elements through the index**
-
+```
    public String getAt(int i){
 
         return list.get(i);
     }
-
+```
 ## The Result
-
+```
 import java.util.ArrayList;
 
 public class Contract extends SmartContract {
@@ -67,7 +67,7 @@ public class Contract extends SmartContract {
         return list.get(i);
     }
 }
-
+```
 ## Deployment 
 
 The standard deployment procedure contains 3 steps: 
