@@ -82,7 +82,7 @@ if(typeof CreditsExtension === "object")
 	// error processing 
 }
 ```
-## **Set of functions for sending calls of extension**
+## **Set of functions for sending extension calls**
 
 **CreditsExtension.authorization(callBack)**
 
