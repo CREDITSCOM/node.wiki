@@ -70,7 +70,7 @@ Here you can see account details. Also, information can be found through QRCode 
 
 To start developing apps using CESER , you can download it here. The object “CreditsExtension” will appear in your console after installing the extension.
 
-**Run up a check on availability of an installed extension (example)**
+**Run up a check on availability of the installed extension (example)**
 ```
 if(typeof CreditsExtension === "object")
 
@@ -82,15 +82,15 @@ if(typeof CreditsExtension === "object")
 	// error processing 
 }
 ```
-## **Set of functions for sending extension calls**
+## Set of functions for sending extension calls
 
 **CreditsExtension.authorization(callBack)**
 
 • Checks user authorization in extension 
 
-• Awaits the _callBack(response)_ function
+• Awaits the ```callBack(response)``` function
 
-• Object is going to be passed to _response_ function:
+• Object is going to be passed to ```response``` function:
 ```
 {
 	message,
@@ -99,9 +99,9 @@ if(typeof CreditsExtension === "object")
 }
 ```
 
-• If _result_ is _undefined_, there will be a description of an error in _message_
+• If ```result``` is ```undefined```, there will be a description of an error in ```message```
 
-• _result_ is going to have a boolean value with a checking result.
+• ```result``` is going to have a boolean value with a checking result.
 
 ## **Example**
 ```
@@ -119,11 +119,11 @@ if(r.result)
 }
 })
 ```
-## **CreditsExtension.balanceGet(Obj,callBack)**
+## CreditsExtension.balanceGet(Obj,callBack)
 
 • Returns balance by a public key
 
-• The object type will be passed to _response_ variable (callBack)
+• The object type will be passed to ```response``` variable (callBack)
 ```
 {
         message,
@@ -134,9 +134,9 @@ if(r.result)
 
 ```
 
-•	If _result_ is _undefined_,  there will be a description of an error in _message_
+•	If ```result``` is ```undefined```,  there will be a description of an error in ```message```
 
-•	result is going to have a boolean value with a checking result
+•	```result``` is going to have a boolean value with a checking result
 
 •	Obj looks like:
 ```
@@ -148,7 +148,7 @@ if(r.result)
 
 If a key is not specified or Obj is _undefined_, then the balance of authorized wallet is going to be returned.
 
-**Call Examples**
+## Call Examples
 
 CreditsExtension.balanceGet(undefined,callBack)
 
@@ -156,7 +156,7 @@ CreditsExtension.balanceGet({},callBack)
 
 CreditsExtension.balanceGet({Key:”Requested key”},callBack)
 
-**Completion example**
+## Example
 ```
 CreditsExtension.balanceGet({Key:”Requested key”},r => {
 if(r.result === undefined){
@@ -181,18 +181,18 @@ CreditsExtension.getHistory(Obj,callBack)
 }
 ```
 
-function callBack(response)
+function ```callBack(response)```
 
-The objects will be passed to _response_ as: 
+The objects will be passed to ```response``` as: 
 ```
 {
 	message,
         result
 }
 ```
-•	If _result_ is _undefined_,  there will be a description of an error in message
+•	If ```result``` is ```undefined```,  there will be a description of an error in message
 
-•	_result_ will contain an array from object type 
+•	```result``` will contain an array from object type 
 ```
 {
 	id -transaction ID,
@@ -204,13 +204,13 @@ The objects will be passed to _response_ as:
 	smartInfo – smart contract condition information
 }
 ```
-Call examples:
+## Call examples:
 
 * CreditsExtension.getHistory({Page:0,Size:100},callBack)
 
 * CreditsExtension.getHistory({Page:0,Size:100,Key:Public key},callBack)
 
-**Example**
+## Example
 ```
 CreditsExtension.getHistory({Page:0,Size:100}, r => {
 
@@ -237,8 +237,8 @@ Compiles a smart contract and reports compilation errors if those are found.
 }
 ```
 
-• If _result_ is _undefined_, there will be a description of an error in _message_
-• _result_ will contain an array from object type 
+• If ```result``` is ```undefined```, there will be a description of an error in ```message```
+• ```result``` will contain an array from object type 
 ```
 {
 	name – class name,
@@ -269,7 +269,7 @@ console.log(r.result);
         result
 }
 ```
-If _result_ is _undefined_, there will be a description of an error in _message_
+If ```result``` is ```undefined```, there will be a description of an error in ```message```
 
 To send a transaction for a CS transfer, the Transaction object must have the following form:
 ```
