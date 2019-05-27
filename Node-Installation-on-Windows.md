@@ -1,11 +1,12 @@
 
-**Installation of the Credits software.**
+## Installation of the Credits software
 
 Download installation file for Windows x64
 
 [MainNet](https://credits.com/Content/file_users/Credits_Network_for_Windows_x64_4_2_410_0.exe)
 
 [TestNet](https://credits.com/Content/file_users/Testnet-4.2.412.3.exe)
+
 
 After downloading the installer, it should be run with administrator rights, otherwise the system will request them after launching the installer. Downloaded file is on the figure below:
 
@@ -21,7 +22,7 @@ Once installer is launched, a window pops out where you should choose installati
 
 ![](https://lh3.googleusercontent.com/_XPkah2nvJH0aSkLqjfZw2G41dj1aKMmDotFbN9CLhrCLBQb7WTCJ11aLODfxb359EogMv6ZkwDrivwuW3Trs9MG9xS3Duqr3u6t-fKOzDmaxu8FQkFb7bR44HzoFc2VTBYhjdB6)
 
-**Installation with default settings**
+## Installation with default settings
 
 During installation a user will be offered to configure the node:
 
@@ -37,19 +38,19 @@ Upon the first launch of the node (client.exe), users will be offered to create 
 
 ![](https://lh5.googleusercontent.com/B1B33WcVU_eQzODqmzrcHLluSQqaJduWSocESaJ5JVju4J_lia0qC8j-nuON5brRGMzp8HSeeL7Xe1oAqrM3f0bzVGsZnvMcp9QEqI3YICCaQnw46qHlV2Z3FKG09GvLf47n5L7J)
 
-When selecting option 1 (Private key encryption)
+## When selecting option 1 (Private key encryption)
 
 ![](https://lh3.googleusercontent.com/AWL4qapXfcJJaU5sCqs6N7BGNDmOAUpCMoeLDXFUIZPjqwMdJKTK_KKBC0B7V7prtxUrbiUg6ESCwvMMqxuJ9UklgndVhPuKRGy1A-1anCQ7GEs32PIrwH8PUBp4n6nOIOIC3Z6J)
 
 Then input password to generate keys and press “Enter”
 
-When selecting option 2 (without private key encryption)
+## When selecting option 2 (without private key encryption)
 
 ![](https://lh6.googleusercontent.com/Yz-GQptcLAipAS3tHR9MuJE009ALowomCSu9hn_Rw2M5mdLyIrv6ETns2QBOa2KFNpal9BBt32j7XMKxGw8LAElMJavJCjDszmW8eBnL9HcqLOIc78mY_NR4VqBCzq3FLJe5X6O1)
 
 Keys are generated without entering the password.
 
-**Installation with extended parameters**
+## Installation with extended parameters
 
 During installation users will be offered to configure the node
 
@@ -57,7 +58,7 @@ During installation users will be offered to configure the node
 
 Configuration window is split in 3 sections:
 
-Bootstrap
+## Bootstrap
 
 * Signal server (on the figure below)
 * Selection of Ip address and port of signal server. If port is not specified, it’s selected by default
@@ -72,16 +73,16 @@ Bootstrap
 
 ![](https://lh5.googleusercontent.com/Wt25Fyi-aPoretEX_nzp63r7zK1GfONF9Qb9DZu9LaEC8Nw1vG03HzvJsE6srY-GD_WiW1J0Ed9nibxKtiaXenG-BkmWufrpxDD5jfW6-Ywwi8JUnof-rdb93MYUO_EFYH23e_gN)
 
-Node
+## Node
 
 ![](https://lh6.googleusercontent.com/U26kp8f7civLWjlUvFK5NiOwU-JijZLRtIhnWhGxbmaPpNoVurAUlF9LwrH2p9phDceqtveZzXtU8RhgEnX3nIZ3Cv54XxdW4cqGuLiV3URM12hogp4PAZNJNIY63DYfg0JetrwJ)
 
 This specifies the node operating mode as “node” or “router”
 
-Settings
+## Settings
 
 ![](https://lh3.googleusercontent.com/pE8s93nOpHjISaxcbDDSQeMiGzc7kN39rSBcwT5ljeIqq-2iY-z-gdTai6atpn70hZxDAtpxI_k7w-hAlHHMcyHBIJvcxccgBbwEx33pTHZOTbgKBE8QHWU9DH9ALPQDjm-1e-eB)
-
+```
 **Server ip**- Start server address
 
 **Server port** - Start server port
@@ -101,18 +102,19 @@ Settings
 **Api port** - API public port
 
 **Executor port** -  Executor public port
+```
 
 After that, node will try to connect to the network.
 
-Successful connection is displayed on the figure below
+Successful connection is displayed on the figure below:
 
 ![](https://lh5.googleusercontent.com/m-kN8LC2dhZPuTJ8dZKdvqh0tNUJZrxk7ZIS0aRARcJx9QDGlcoRi6VOJ0zzauT6coZ0WsDplaea0i1tg-NVC4LU5d1popyfnp2Y1zTlcnm0vGqjMtEm2Hdj4xRgfdy7LrIe1Y-Z)
 
-**Configuring Credits software after installation**
+## Configuring Credits software after installation
 
 If it’s necessary to configure the software once again, package includes a tool “configurator.exe” that allows to repeat this procedure.
 
-## ADDITION
+## An Addition
 
 There is a node participating in consensus with the balance of 50 000+ CS. Both public and private key files can be found in the following folder: C:\Credits (they are generated during the first node run). In order to participate in the consensus, a user must have a balance of 50k CS on their wallet. 
 
