@@ -1,6 +1,6 @@
 **Basics**
 - [[Home]]
-- [[Getting Started|Getting-Started-With-Grin:-Links-and-Resources]]
-    - [[Node Installation on Linux]]
-    - [[Node Installation on Windows]]
-    - [[Credits Extension "CESER"]]
+- [[Getting Started|Getting-Started-With-Node-Installation:]]
+    - [[Node Installation on Linux|Node-Installation-on-Linux]]
+    - [[Node Installation on Windows|Node-Installation-on-Windows]]
+    - [[Credits Extension "CESER"|Credits-Extension-"CESER"]]
