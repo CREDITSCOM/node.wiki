@@ -1,26 +1,29 @@
 # Creating a smart contract. Reading and writing a list with built-in data types
 
 In order to create a smart contract with the list support, it’s necessary to add the following line of code at the beginning of the smart contract:
-
-* import java.util.ArrayList;
+```
+import java.util.ArrayList;
+```
 
 ## Declare a variable in class
-
-* private final ArrayList<String> list;
+```
+private final ArrayList<String> list;
+```
 
 ## Create a variable in constructor
-
-* list = new ArrayList<>();
+```
+list = new ArrayList<>();
+```
 
 ## Writing a list
 In order to write a list, the standard methods are used for adding the element to an array.
-
+```
     public void addRange(){
         for(int i = 0; i < 10000; i++) {
             list.add(i + "00000");
         }
     }
-
+```
 ## Reading an array
 
 **Method which returns the number of lines of an array list** 
