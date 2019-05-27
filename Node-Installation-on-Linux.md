@@ -1,4 +1,4 @@
-## **Installing Java**
+## Installing Java
 
 ## Java 8
 Due to the Oracle changing terms of use for Java 8, we offer the following solution:
