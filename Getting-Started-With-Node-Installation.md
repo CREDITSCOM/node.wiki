@@ -1,4 +1,4 @@
-# Node Installation Guides
+# Installation Guides
 * [Node Installation on Linux](node-installation-on-linux)
 * [Node Installation on Windows](node-installation-on-windows)
 * [Credits Extension "CESER"](credits-extension-“CESER”)
