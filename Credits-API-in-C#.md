@@ -34,7 +34,7 @@ transaction.Currency = 1;
 
 ## Field Completion for transaction signature
 
-It is necessary create a byte array with a size of 85 bytes. 
+It is necessary to create a byte array with a size of 85 bytes. 
 
 **Table completion**
 
