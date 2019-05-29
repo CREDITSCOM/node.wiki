@@ -5,3 +5,5 @@
     - [[Node Installation on Linux|Node-Installation-on-Linux]]
     - [[Credits Extension "CESER"|Credits-Extension-“CESER”]]
     - [[How to create a smart contract|How-to-create-a-smart-contract]]
+    - [[Credits API in C#]]
+
