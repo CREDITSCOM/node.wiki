@@ -10,9 +10,9 @@
 `var transaction = new Transaction();`
 
 **//Internal transaction number (id)**
-
-`transaction.Id = client.WalletTransactionsCountGet(sourceKeys.PublicKeyBytes).LastTransactionInnerId + 1;`
-
+```
+transaction.Id = client.WalletTransactionsCountGet(sourceKeys.PublicKeyBytes).LastTransactionInnerId + 1;
+```
 **//Initial wallet byte array**
 
 `transaction.Source = sourceKeys.PublicKeyBytes;`
