@@ -4,4 +4,3 @@
 * [Credits Extension "CESER"](credits-extension-“CESER”)
 * [How to create a smart contract](how-to-create-a-smart-contract)
 * [Credits API in C#](credits-API-in-C#)
-* [Credits API in C#](credits-API-in-C#)
