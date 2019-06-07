@@ -9,3 +9,4 @@ Below is information that will help launch the node and connect to the blockchai
     - [[Credits Extension "CESER"|Credits-Extension-“CESER”]]
     - [[How to create a smart contract|How-to-create-a-smart-contract]]
     - [[Credits API in C#|Credits-API-in-C#]]
+    - [[Deterministic-key-generation-cscrypto]]
