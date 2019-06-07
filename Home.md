@@ -3,8 +3,9 @@ Welcome to the node Wiki!
 
 Below is information that will help launch the node and connect to the blockchain network.
 
-# Installation Guides
-* [Node Installation on Linux](node-installation-on-linux)
-* [Node Installation on Windows](node-installation-on-windows)
-* [How to create a smart contract](how-to-create-a-smart-contract)
-* [Credits Extension "CESER"](credits-extension-“CESER”)
+- [[Getting Started|Getting-Started-With-Node-Installation]]
+    - [[Node Installation on Windows|Node-Installation-on-Windows]]
+    - [[Node Installation on Linux|Node-Installation-on-Linux]]
+    - [[Credits Extension "CESER"|Credits-Extension-“CESER”]]
+    - [[How to create a smart contract|How-to-create-a-smart-contract]]
+    - [[Credits API in C#|Credits-API-in-C#]]
