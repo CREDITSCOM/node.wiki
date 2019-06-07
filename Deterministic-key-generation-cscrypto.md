@@ -1,5 +1,5 @@
 
-# Deterministic key generation credits_platform.
+# Deterministic key generation credits_platform
 
     Generate a key pair or several using one of the seed (seed-phrase) from the dictionary bip39.
 
