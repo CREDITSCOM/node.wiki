@@ -243,3 +243,10 @@ generate the key pair key and upload it to the key.json file
 * key - the name of your key
 
 the first key will be your key node
+# Key encryption using file 
+
+This is the Argon2 algorithm. It is used to get an encryption key from a file or password. Roughly speaking, we consider the file hash or password hash in a special way. On a 2.8 Ghz Core i7 CPU, it takes approximately 3.5 seconds to generate the necessary key and 1 GB of RAM is used. Then we use this generated key together with a random salt for a symmetric authentic stream encryption. Encryption algorithm chacha20, authentication algorithm poly1305.
+
+[https://tools.ietf.org/html/draft-agl-tls-chacha20poly1305-04](https://tools.ietf.org/html/draft-agl-tls-chacha20poly1305-04) 
+
+You can use a file up to 4 GB!!!
